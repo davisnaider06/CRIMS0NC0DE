@@ -106,7 +106,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h3 className="font-semibold">E-mail</h3>
-                    <p className="text-muted-foreground">contato@crims0mcode.com</p>
+                    <p className="text-muted-foreground">CrimsonForge01@outlook.com</p>
                   </div>
                 </div>
               </CardContent>
